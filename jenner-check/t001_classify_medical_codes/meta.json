@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_classify_medical_codes",
+  "source_file": "Stim_Opi_MedCodes.sas",
+  "source_blob_sha": "6d98886e30b6eac110b5db4795a94206d353f9aa",
+  "source_commit": "7a6ab23e46195b9ad426c45f738ba3566d5123af",
+  "tier": "real_data",
+  "notes": "Core classification DATA step of the create_output_table macro: flags each medical record against stimulant/opioid code lists and derives the non-therapeutic roll-up flags. Input is the repository's own preloaded_data example (Example 3, fake_data). The mapping-derived code lists, normally built by PROC SQL SELECT ... INTO : from Code_Mapping_GitHub.xlsx, are supplied in autoexec.sas with exactly the values that step yields for the sample codes."
+}

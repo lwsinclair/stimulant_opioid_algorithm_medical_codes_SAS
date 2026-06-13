@@ -1,0 +1,19 @@
+                                     Stimulant / opioid medical-code classification                                     
+
+  Obs    ID  VISITTYPE       CODE  STIM_ANY_CODE  OPIOID_ANY_CODE  STIM_ANY_NON_TX_CODE  OPIOID_ANY_NON_TX_CODE
+    1  123X  ED         C9046                  1                0                     0                       0
+    2  456X  ED-to-IP   T40694                 0                1                     0                       1
+    3  789Y  IP         F339                   0                0                     0                       0
+    4  012Y  IP         F1111                  0                1                     0                       1
+    5  254P  ED-to-IP   F12222                 0                0                     0                       0
+    6  835T  ED         F15220                 1                0                     1                       0
+    7  624X  IP         F18120                 0                0                     0                       0
+    8  826P  NA         G9578                  0                1                     0                       0
+    9  426P  OP         Z915                   0                0                     0                       0
+   10  264X  IP         F419                   0                0                     0                       0
+   11  926P  ED         F419                   0                0                     0                       0
+   12  012Y  IP         F1123                  0                1                     0                       1
+   13  913Z  OP         372862                 1                0                     0                       0
+   14  837w  ED         151612                 1                0                     0                       0
+   15  787x  ED         699449003              1                0                     1                       0
+

@@ -1,0 +1,9 @@
+                                Per-patient roll-up with stimulant / opioid co-use flag                                 
+
+  Obs    ID  VISITTYPE  STIM_ANY_NON_TX_CODE  OPIOID_ANY_NON_TX_CODE  STIM_OPIOID_COUSE
+    1  012Y  IP                            1                       1                  1
+    2  123X  ED                            0                       0                  0
+    3  456X  ED-to-IP                      0                       1                  0
+    4  787x  ED                            1                       0                  0
+    5  835T  ED                            1                       0                  0
+
